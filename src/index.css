@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-nuit antialiased; }
+  h1, h2, h3, h4 { @apply font-titre tracking-tight text-nuit; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-cyan-deep; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .carte { @apply rounded-carte border border-gris-600 bg-white; }
+  .lien { @apply font-medium text-cyan-deep underline decoration-cyan/50 underline-offset-4 hover:decoration-cyan-deep; }
+  .btn { @apply inline-flex items-center gap-2 rounded-lg px-5 py-2.5 font-semibold transition-colors; }
+  .btn-plein { @apply btn bg-cyan text-nuit hover:bg-white; }
+  .btn-contour { @apply btn border border-white/40 text-white hover:bg-white/10; }
+  .btn-nuit { @apply btn bg-nuit text-white hover:bg-nuit-700; }
+  .quadrillage {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
+
+/* Unique animation de chargement : l’entrée du titre de la page d’accueil */
+@keyframes entree { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.entree { animation: entree 0.6s ease-out both; }
