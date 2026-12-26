@@ -1,39 +1,42 @@
+
 import type { Competence, CompetenceId } from '../types'
 
 // Les cinq compétences du référentiel BUT GIM.
-// Les champs « appris », « difficultés » et « progression » sont des brouillons tirés de mes comptes rendus :
-// relis-les, corrige-les et complète-les avec tes propres mots. Un champ vide s’affiche « À compléter ».
 export const competences: Competence[] = [
   {
     id: 'C1',
     titre: 'Maintenir en condition opérationnelle un système pluritechnique',
     presentation:
-      'Compétence centrée sur la maintenance : comprendre un système, repérer ses organes critiques, choisir une stratégie de maintenance et intervenir correctement.',
+      'La maintenance consiste à comprendre le fonctionnement d’une machine, à repérer les éléments qui peuvent s’user ou tomber en panne et à prévoir les interventions nécessaires pour la garder en bon état.',
     implique: [
-      'Décomposer un système et en établir la nomenclature (AC11.01).',
-      'Identifier les organes critiques et construire un plan de maintenance préventive (AC11.02).',
-      'Formaliser les outils, les critères de réussite et les règles de sécurité d’une intervention (AC11.03).',
+      'Comprendre comment fonctionne un système et identifier les différents éléments qui le composent (AC11.01).',
+      'Repérer les pièces importantes à surveiller et prévoir les opérations de maintenance adaptées (AC11.02).',
+      'Préparer une intervention en choisissant les outils nécessaires, les étapes à suivre et les règles de sécurité à respecter (AC11.03).',
     ],
     appris: [
-      'Démonter un sous-ensemble, repérer un élément défaillant (calcaire sur une résistance) et décider d’une maintenance corrective (SAÉ 1.01).',
-      'Rédiger une gamme de démontage / montage avec outillage, temps et remarques (SAÉ 1.01).',
-      'Distinguer maintenance préventive systématique, conditionnelle, palliative et curative (SAÉ 2.01).',
-      'Construire un plan de maintenance préventive et renseigner des bons de travail (SAÉ 2.01).',
+      'Démonter une machine à laver, identifier ses composants et repérer un problème lié à l’accumulation de calcaire sur la résistance (SAÉ 1.01).',
+      'Préparer une gamme de démontage et de remontage en indiquant les outils nécessaires, le temps prévu et les remarques utiles (SAÉ 1.01).',
+      'Découvrir les différentes méthodes de maintenance : préventive systématique, conditionnelle, palliative et corrective (SAÉ 2.01).',
+      'Participer à la création d’un plan de maintenance préventive et à la rédaction de bons de travail pour le projet GIM’ÉOLE (SAÉ 2.01).',
     ],
     difficultes: [
-      'Accès difficile à la résistance de la machine à laver (SAÉ 1.01).',
-      'Repérage des câbles du pressostat (SAÉ 1.01).',
+      'L’accès à la résistance de la machine à laver était difficile, ce qui a demandé de bien repérer les différentes étapes du démontage (SAÉ 1.01).',
+      'Le repérage des câbles du pressostat n’était pas évident au début (SAÉ 1.01).',
     ],
     progression: [
-      'Vérifier le plan de maintenance de GIM’ÉOLE sur le prototype réel, pendant la fabrication et les essais en soufflerie.',
+      'J’aimerais mettre en pratique le plan de maintenance de GIM’ÉOLE sur le prototype réel, notamment pendant sa fabrication et les essais en soufflerie.',
     ],
   },
   {
     id: 'C2',
     titre: 'Améliorer un système pluritechnique',
     presentation:
-      'Compétence 2 du référentiel. Aucune réalisation n’y est encore rattachée dans ce portfolio.',
-    implique: [],
+      'Améliorer un système, c’est chercher à le faire évoluer pour qu’il réponde mieux à ses besoins. Cela peut passer par le remplacement d’un composant, l’adaptation d’un équipement ou la recherche d’une solution pour améliorer son fonctionnement.',
+    implique: [
+      'Comprendre les composants : identifier les différents éléments d’un système et comprendre leur rôle dans son fonctionnement (AC12.01).',
+      'Remplacer un composant : suivre les étapes nécessaires pour démonter un ancien élément et installer un nouveau composant (AC12.02).',
+      'Préparer une amélioration : rechercher les informations techniques nécessaires pour choisir et réaliser la mise à niveau du système (AC12.03).',
+    ],
     appris: [],
     difficultes: [],
     progression: [],
