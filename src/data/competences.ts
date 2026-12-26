@@ -120,19 +120,26 @@ export const competences: Competence[] = [
     presentation:
       'Compétence centrée sur la prévention : identifier les dangers, protéger les intervenants et préparer les contrôles qui garantissent un fonctionnement sûr.',
     implique: [
-      'Identifier dangers, situations dangereuses et dommages pour chaque phase de vie d’un système.',
-      'Choisir des protections adaptées (EPI, information, formation, protection intrinsèque).',
-      'Préparer les mesures et la surveillance qui permettent de détecter une anomalie.',
-    ],
+  'Identifier les dangers et les situations dangereuses liés à un système, en tenant compte de ses différentes phases de vie (AC15.01).',
+  'Choisir les moyens de prévention et de protection adaptés pour limiter les risques et permettre aux personnes d’intervenir en sécurité (AC15.02).',
+  'Utiliser les outils et les méthodes adaptés pour réaliser des mesures et des contrôles permettant de vérifier le bon fonctionnement d’un système (AC15.03).',
+],
     appris: [
-      'Analyser les risques d’une machine à laver sur trois phases : mise en service, exploitation, maintenance (SAÉ 1.05).',
-      'Relier une analyse de risque aux normes (ISO 12100, ISO 45001, NF C 18-510…) et aux conséquences d’un accident du travail (SAÉ 1.05).',
-      'Choisir des instruments, des méthodes de mesure et des consignes de sécurité pour contrôler une éolienne (SAÉ 2.05).',
-    ],
-    difficultes: [],
+  'Analyser les risques liés à une machine à laver en étudiant trois phases : la mise en service, l’exploitation et la maintenance (SAÉ 1.05).',
+  'Comprendre l’intérêt des normes de sécurité, et faire le lien entre les risques professionnels et leurs conséquences (SAÉ 1.05).',
+  'Identifier les instruments de mesure, les méthodes de contrôle et les consignes de sécurité nécessaires pour vérifier une éolienne dans le cadre du projet GIM’ÉOLE (SAÉ 2.05).',
+],
+    difficultes: [
+    'Identifier tous les dangers possibles sur les différentes phases de vie d’une machine à laver.',
+    'Évaluer les risques et choisir les mesures de prévention les plus adaptées.',
+    'Choisir les instruments de mesure adaptés aux contrôles à réaliser sur l’éolienne.',
+    'Comprendre comment interpréter les résultats des mesures pour vérifier le fonctionnement du système.',
+  ],
     progression: [
-      'Réaliser les mesures réelles prévues pendant la fabrication, l’assemblage et les essais de l’éolienne.',
-    ],
+  'Réaliser les mesures réelles prévues pendant la fabrication et l’assemblage de l’éolienne.',
+  'Gagner en autonomie dans le choix et l’utilisation des instruments de mesure et de contrôle.',
+  'M’améliorer dans l’interprétation des résultats pour repérer les anomalies et vérifier que le système fonctionne correctement.',
+],
   },
 ]
 
