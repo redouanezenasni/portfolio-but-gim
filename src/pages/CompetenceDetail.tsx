@@ -4,7 +4,6 @@ import type { ReactNode } from 'react'
 import PageHeader from '../components/PageHeader'
 import Vide from '../components/Vide'
 import DocLink from '../components/DocLink'
-import Notice from '../components/Notice'
 import { competences, getCompetence } from '../data/competences'
 import { realisations } from '../data/realisations'
 import { autoevaluation } from '../data/autoevaluation'
@@ -61,9 +60,6 @@ export default function CompetenceDetail() {
             </ul>
           ) : (
             <Vide texte="Aucune réalisation rattachée pour l’instant." />
-          )}
-          {c.id === 'C5' && (
-            <Notice><p>La SAÉ 2.05 est rattachée à C5 d’après le diaporama de soutenance. À confirmer avec la grille de l’IUT.</p></Notice>
           )}
         </Section>
         <Section titre="Mes preuves">

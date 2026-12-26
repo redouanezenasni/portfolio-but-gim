@@ -33,7 +33,6 @@ export const navigation = [
   { to: '/a-propos', label: 'À propos' },
   { to: '/competences', label: 'Compétences' },
   { to: '/realisations', label: 'Réalisations' },
-  { to: '/projet-gimeole', label: 'Projet GIM’ÉOLE' },
   { to: '/autoevaluation', label: 'Autoévaluation' },
   { to: '/evolution', label: 'Évolution' },
 ]
