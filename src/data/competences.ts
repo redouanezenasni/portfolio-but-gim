@@ -37,27 +37,51 @@ export const competences: Competence[] = [
       'Remplacer un composant : suivre les étapes nécessaires pour démonter un ancien élément et installer un nouveau composant (AC12.02).',
       'Préparer une amélioration : rechercher les informations techniques nécessaires pour choisir et réaliser la mise à niveau du système (AC12.03).',
     ],
-    appris: [],
-    difficultes: [],
-    progression: [],
+    
+    appris: [
+      'Comprendre le fonctionnement d’un démarrage moteur et découvrir l’intérêt d’utiliser un variateur électronique pour faire évoluer son fonctionnement (SAÉ 1.02).',
+      'Comparer une installation existante avec une nouvelle solution technique, notamment à travers les schémas électriques avant et après modification (SAÉ 1.02).',
+      'Découvrir les différences entre un système pneumatique et un système électrique pour déplacer une charge (SAÉ 2.02).',
+      'Comparer plusieurs solutions techniques, comme le moteur pas à pas et le servomoteur, en tenant compte des contraintes de l’installation (SAÉ 2.02).',
+      'Réaliser des calculs de dimensionnement et comprendre leur importance dans le choix d’un nouvel équipement (SAÉ 2.02).',
+    ],
+    difficultes: [
+      'Comprendre le fonctionnement de certains composants électriques et leur rôle dans le démarrage du moteur (SAÉ 1.02).',
+      'Identifier les modifications nécessaires entre le schéma électrique initial et celui avec le variateur (SAÉ 1.02).',
+      'Comprendre les caractéristiques techniques des différentes solutions d’actionnement et savoir les comparer (SAÉ 2.02).',
+      'Réaliser et interpréter les calculs de dimensionnement pour vérifier si la solution choisie répond aux contraintes imposées (SAÉ 2.02).',
+    ],
+    progression: [
+      'M’améliorer dans la lecture et la réalisation de schémas électriques.',
+      'Être plus à l’aise dans le choix d’une solution technique en comparant ses avantages, ses limites et son coût.',
+      'Progresser dans les calculs de dimensionnement et apprendre à mieux justifier mes choix techniques.',
+    ],
+
   },
   {
     id: 'C3',
     titre: 'Organiser l’installation d’un système pluritechnique',
     presentation:
-      'Compétence centrée sur la préparation et la réalisation du raccordement d’un équipement, puis la vérification de son fonctionnement.',
+      'Organiser l’installation d’un système, c’est préparer les différents éléments avant de les mettre en service. Il faut comprendre ce que l’installation doit faire, repérer les composants, réaliser les branchements et vérifier que tout fonctionne comme prévu.',
     implique: [
-      'Préparer l’installation : fonctionnement attendu, composants, entrées/sorties, GRAFCET, schéma de commande (AC13.01).',
-      'Exécuter une opération technique : programmer, câbler et vérifier sur un banc d’essai (AC13.02).',
+      'Préparer une installation en identifiant les composants, les entrées et les sorties, et en définissant le fonctionnement attendu à l’aide d’outils comme le GRAFCET (AC13.01).',
+      'Réaliser les opérations nécessaires à l’installation : programmation, câblage et vérification du fonctionnement sur un banc d’essai (AC13.02).',
     ],
     appris: [
-      'Analyser un cahier des charges et repérer les entrées et sorties d’un automate (SAÉ 2.03).',
-      'Écrire deux GRAFCET (fonctionnement normal et gestion des défauts) et les programmer sous PL7 Pro (SAÉ 2.03).',
-      'Câbler un banc d’essai en 24 V continu et tester le fonctionnement par simulation des niveaux et des défauts (SAÉ 2.03).',
+      'Lire un cahier des charges et identifier les entrées et les sorties nécessaires au fonctionnement d’un système automatisé (SAÉ 2.03).',
+      'Construire deux GRAFCET pour décrire le fonctionnement normal du système et la gestion des défauts (SAÉ 2.03).',
+      'Programmer le fonctionnement de l’installation avec le logiciel PL7 Pro (SAÉ 2.03).',
+      'Vérifier le fonctionnement du programme en simulant les niveaux d’eau et différentes situations de défaut à l’aide de voyants (SAÉ 2.03).',
     ],
-    difficultes: [],
+    difficultes: [
+      'Traduire le cahier des charges en étapes de fonctionnement claires pour construire le GRAFCET.',
+      'Bien comprendre les transitions et les conditions nécessaires au passage d’une étape à une autre.',
+      'Repérer les entrées et les sorties de l’automate pour réaliser correctement le câblage.',
+    ],
     progression: [
-      'Réaliser la partie puissance, non traitée dans la SAÉ 2.03 (pompes simulées par des sorties et des voyants).',
+      'M’améliorer dans la réalisation et la lecture de schémas électriques.',
+      'Gagner en autonomie lors du câblage et du raccordement des équipements.',
+      'Être davantage capable de diagnostiquer et de corriger les défauts d’une installation automatisée.',
     ],
   },
   {
