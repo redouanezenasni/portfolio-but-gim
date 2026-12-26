@@ -8,8 +8,6 @@ export const sae205: Realisation = {
   domaine: 'Contrôle et mesure',
   statut: 'Terminée',
   competences: ['C5'],
-  noteCompetences:
-    'L’intitulé de la SAÉ est « Contrôler et mesurer » ; le diaporama de soutenance la présente sous la compétence « Sécuriser ». À confirmer avec la grille de l’IUT.',
   pageDediee: { to: '/projet-gimeole', label: 'Ouvrir la page Projet GIM’ÉOLE' },
   resume:
     'Identification des grandeurs à contrôler sur l’éolienne, choix des instruments, méthodes de mesure, plan de mesure prévisionnel et plan de surveillance.',
