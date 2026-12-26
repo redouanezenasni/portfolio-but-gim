@@ -36,16 +36,22 @@ export default function Home() {
         <h2 className="text-3xl font-semibold">Mon profil</h2>
         <div className="mt-6 grid gap-6 md:grid-cols-3">
           <div className="carte p-5">
-            <h3 className="text-xl font-semibold">Étudiant en BUT 2 GIM</h3>
-            <p className="mt-2 text-nuit-700">{profil.formation}, {profil.annee.toLowerCase()}, à l’{profil.etablissement}.</p>
+            <h3 className="text-xl font-semibold">Ma formation</h3>
+<p className="mt-2 text-nuit-700">
+  Je suis en deuxième année de BUT Génie Industriel et Maintenance à l'IUT de Tremblay-en-France.
+</p>
           </div>
           <div className="carte p-5">
-            <h3 className="text-xl font-semibold">Parcours ISP</h3>
-            <p className="mt-2 text-nuit-700">{profil.parcours}, semestre {profil.semestre}.</p>
+            <h3 className="text-xl font-semibold">Mon parcours</h3>
+<p className="mt-2 text-nuit-700">
+  J'ai choisi le parcours ISP, qui me permet de découvrir différents domaines liés aux systèmes industriels.
+</p>
           </div>
           <div className="carte p-5">
-            <h3 className="text-xl font-semibold">Domaines d’intérêt</h3>
-            <p className="mt-2 text-nuit-700">{profil.domainesInteret.join(', ').toLowerCase().replace(/^./, (c) => c.toUpperCase())}.</p>
+            <h3 className="text-xl font-semibold">Ce qui m'intéresse</h3>
+<p className="mt-2 text-nuit-700">
+  J'aime particulièrement l'automatisme, comprendre le fonctionnement des machines et découvrir les systèmes automatisés.
+</p> 
           </div>
         </div>
         <p className="mt-4"><Link to="/a-propos" className="lien">En savoir plus sur mon parcours</Link></p>
