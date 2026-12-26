@@ -84,16 +84,36 @@ export const competences: Competence[] = [
       'Être davantage capable de diagnostiquer et de corriger les défauts d’une installation automatisée.',
     ],
   },
+  
   {
     id: 'C4',
     titre: 'Participer à la gestion des moyens techniques et humains d’un service',
     presentation:
-      'Compétence 4 du référentiel. Le rattachement de l’étude documentaire sur Ampere Douai à cette compétence reste à confirmer.',
-    implique: [],
-    appris: [],
-    difficultes: [],
-    progression: [],
+      'Cette compétence consiste à comprendre comment un service s’organise pour fonctionner correctement. Il faut prendre en compte les personnes, les équipements, les interventions et les informations nécessaires pour assurer le bon déroulement des activités.',
+    implique: [
+      'Utiliser un vocabulaire technique adapté pour communiquer et présenter des informations dans un contexte industriel (AC14.01).',
+      'Traiter et organiser des informations techniques afin de les exploiter et de répondre aux besoins d’un service (AC14.04).',
+    ],
+    appris: [
+      'Découvrir comment un service maintenance s’organise au sein d’une entreprise industrielle à travers l’étude d’Ampere Douai (SAÉ 2.04).',
+      'Comprendre les différents niveaux de maintenance ainsi que les stratégies préventive, corrective et prédictive (SAÉ 2.04).',
+      'Découvrir le rôle de la GMAO dans le suivi des interventions et la gestion des informations de maintenance (SAÉ 2.04).',
+      'Comprendre l’importance de la planification et de la gestion des pièces détachées pour limiter les interruptions de production (SAÉ 2.04).',
+      'Sélectionner, trier et organiser des informations techniques pour les présenter clairement sur une affiche réalisée en groupe (SAÉ 2.04).',
+      'Utiliser un vocabulaire adapté pour expliquer l’organisation et les méthodes de maintenance industrielle (SAÉ 2.04).',
+    ],
+    difficultes: [
+      'Trier les nombreuses informations recueillies par le groupe pour ne conserver que les éléments les plus importants pour l’affiche.',
+      'Comprendre certaines notions liées à l’organisation de la maintenance industrielle et les reformuler avec des mots simples.',
+      'Organiser les informations de manière claire pour que l’affiche soit compréhensible et agréable à lire.',
+    ],
+    progression: [
+      'Approfondir ma compréhension de l’organisation d’un service maintenance et des relations entre les différents services d’une entreprise.',
+      'M’améliorer dans le traitement et l’analyse d’informations techniques provenant de différentes sources.',
+      'Gagner en aisance pour présenter des informations techniques à l’oral et utiliser un vocabulaire professionnel adapté.',
+    ],
   },
+
   {
     id: 'C5',
     titre: 'Sécuriser le fonctionnement d’un système',

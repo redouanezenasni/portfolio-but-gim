@@ -7,8 +7,7 @@ export const etudeAmpere: Realisation = {
   semestre: 'S2',
   domaine: 'Management de la maintenance',
   statut: 'Terminée',
-  competences: [],
-  noteCompetences: 'Rattachement aux compétences à confirmer.',
+  competences: ['C4'],
   resume:
     'Travail documentaire sur le management et la maintenance industrielle chez Ampere Douai, présenté sous forme d’affiche (juin 2026).',
   travaux: [
@@ -18,9 +17,10 @@ export const etudeAmpere: Realisation = {
     'Un exemple d’amélioration continue et des indicateurs clés.',
   ],
   precisions: [
-    'Il s’agit d’une étude documentaire. Elle ne constitue ni une expérience professionnelle ni une visite du site.',
-    'Travail d’équipe : Redouane Zenasni, Mohamed Merbah, Melvinn Carry, Brice Nougaret.',
-  ],
+  'Il s’agit d’une étude documentaire sur l’organisation de la maintenance industrielle chez Ampere Douai.',
+  'La visite du site et les échanges avec l’interlocuteur ont été réalisés par deux membres du groupe. Ils nous ont ensuite transmis leurs notes, les réponses obtenues et les photos pour que nous puissions exploiter ces informations ensemble.',
+  'J’ai participé au travail collectif d’analyse des informations et à la réalisation de l’affiche. Je n’ai pas participé directement à la visite de l’usine.',
+],
   equipe: ['Redouane Zenasni', 'Mohamed Merbah', 'Melvinn Carry', 'Brice Nougaret'],
   blocs: [
     {
@@ -43,6 +43,17 @@ export const etudeAmpere: Realisation = {
         'Décision : remontée du besoin par les techniciens, écoute de l’équipe, achat de clés adaptées. Gain indiqué : temps d’intervention divisé par 3.',
       ],
     },
+    {
+  titre: 'Ce que j’ai appris',
+  liste: [
+    'Comprendre comment un service maintenance organise ses interventions.',
+    'Différencier les cinq niveaux de maintenance et les stratégies préventive, corrective et prédictive.',
+    'Comprendre le rôle de la GMAO dans le suivi des interventions.',
+    'Identifier l’importance de la gestion des pièces détachées et de la planification.',
+    'Comprendre les échanges entre les équipes de maintenance et de production.',
+    'Sélectionner et organiser des informations techniques pour les présenter clairement.',
+  ],
+},
     {
       titre: 'Sources',
       paragraphes: ['Photographie © Renault Group ; icônes de la bibliothèque Canva (mentions portées sur l’affiche).'],
