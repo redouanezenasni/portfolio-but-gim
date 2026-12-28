@@ -8,7 +8,6 @@ export const sae201: Realisation = {
   domaine: 'Maintenance industrielle',
   statut: 'Terminée',
   competences: ['C1'],
-  pageDediee: { to: '/projet-gimeole', label: 'Ouvrir la page Projet GIM’ÉOLE' },
   resume:
     'Étude de l’éolienne du concours GIM’ÉOLE : chaîne cinématique, composants critiques, stratégie de maintenance, plan de maintenance préventive et bons de travail.',
   travaux: [
@@ -19,7 +18,6 @@ export const sae201: Realisation = {
   ],
   precisions: [
     'Le compte rendu est celui d’un premier mois de développement : l’éolienne est encore en phase de conception.',
-    'Le compte rendu vise les apprentissages critiques AC11.01 à AC11.03 ; leur validation relève de l’IUT.',
   ],
   equipe: ['Zainab Zeggai', 'Mohamed Yacine Merbah', 'Redouane Zenasni'],
   blocs: [
