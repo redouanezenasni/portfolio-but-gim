@@ -20,6 +20,14 @@ export const sae201: Realisation = {
     'Le compte rendu est celui d’un premier mois de développement : l’éolienne est encore en phase de conception.',
   ],
   equipe: ['Zainab Zeggai', 'Mohamed Yacine Merbah', 'Redouane Zenasni'],
+   blocs: [
+    {
+      titre: 'Travail réalisé',
+      paragraphes: [
+        'Cette SAÉ m’a permis de découvrir les différentes étapes de préparation d’une stratégie de maintenance pour une éolienne. Le travail a notamment porté sur l’étude de la chaîne cinématique, l’identification des composants critiques et l’élaboration d’un plan de maintenance préventive.',
+      ],
+    },
+  ],
   preuves: [
     { label: 'Compte rendu SAÉ 2.01', fichier: 'documents/sae-2-01-gimeole-compte-rendu.pdf', type: 'pdf' },
     { label: 'Diaporama de soutenance SAÉ 2.01', fichier: 'documents/sae-2-01-gimeole-diaporama.pdf', type: 'pdf' },
