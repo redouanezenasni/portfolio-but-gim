@@ -6,7 +6,6 @@ import Competences from './pages/Competences'
 import CompetenceDetail from './pages/CompetenceDetail'
 import Realisations from './pages/Realisations'
 import RealisationDetail from './pages/RealisationDetail'
-import Autoevaluation from './pages/Autoevaluation'
 import Evolution from './pages/Evolution'
 import NotFound from './pages/NotFound'
 
@@ -20,7 +19,6 @@ export default function App() {
         <Route path="competences/:id" element={<CompetenceDetail />} />
         <Route path="realisations" element={<Realisations />} />
         <Route path="realisations/:slug" element={<RealisationDetail />} />
-        <Route path="autoevaluation" element={<Autoevaluation />} />
         <Route path="evolution" element={<Evolution />} />
         <Route path="*" element={<NotFound />} />
       </Route>

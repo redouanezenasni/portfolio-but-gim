@@ -33,6 +33,5 @@ export const navigation = [
   { to: '/a-propos', label: 'À propos' },
   { to: '/competences', label: 'Compétences' },
   { to: '/realisations', label: 'Réalisations' },
-  { to: '/autoevaluation', label: 'Autoévaluation' },
   { to: '/evolution', label: 'Évolution' },
 ]
