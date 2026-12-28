@@ -20,9 +20,6 @@ export const sae201: Realisation = {
     'Le compte rendu est celui d’un premier mois de développement : l’éolienne est encore en phase de conception.',
   ],
   equipe: ['Zainab Zeggai', 'Mohamed Yacine Merbah', 'Redouane Zenasni'],
-  blocs: [
-    { titre: 'Voir la page dédiée', paragraphes: ['Le détail complet (cinématique, composants, défaillances, plan de maintenance) se trouve sur la page « Projet GIM’ÉOLE ».'] },
-  ],
   preuves: [
     { label: 'Compte rendu SAÉ 2.01', fichier: 'documents/sae-2-01-gimeole-compte-rendu.pdf', type: 'pdf' },
     { label: 'Diaporama de soutenance SAÉ 2.01', fichier: 'documents/sae-2-01-gimeole-diaporama.pdf', type: 'pdf' },
