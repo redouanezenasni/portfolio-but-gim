@@ -6,7 +6,6 @@ import Vide from '../components/Vide'
 import DocLink from '../components/DocLink'
 import { competences, getCompetence } from '../data/competences'
 import { realisations } from '../data/realisations'
-import { autoevaluation } from '../data/autoevaluation'
 import NotFound from './NotFound'
 
 function Section({ titre, children }: { titre: string; children: ReactNode }) {
@@ -34,7 +33,6 @@ export default function CompetenceDetail() {
   const i = competences.findIndex((x) => x.id === c.id)
   const prec = competences[i - 1]
   const suiv = competences[i + 1]
-  const auto = autoevaluation[c.id]
 
   return (
     <>
@@ -74,15 +72,6 @@ export default function CompetenceDetail() {
         <Section titre="Ce que j’ai appris"><Liste items={c.appris} /></Section>
         <Section titre="Mes difficultés"><Liste items={c.difficultes} /></Section>
         <Section titre="Mes axes de progression"><Liste items={c.progression} /></Section>
-        <Section titre="Autoévaluation">
-          {auto.positionnement ? (
-            <p className="carte p-4">{auto.positionnement}</p>
-          ) : (
-            <Vide texte="Autoévaluation à renseigner après validation des modalités demandées par l’IUT." />
-          )}
-          <Link to="/autoevaluation" className="lien">Voir le tableau d’autoévaluation</Link>
-        </Section>
-
         <nav aria-label="Compétences voisines" className="flex justify-between gap-4 border-t border-gris-600 pt-6">
           {prec ? <Link to={`/competences/${prec.id}`} className="lien inline-flex items-center gap-2"><ArrowLeft aria-hidden className="h-4 w-4" />{prec.id}</Link> : <span />}
           {suiv ? <Link to={`/competences/${suiv.id}`} className="lien inline-flex items-center gap-2">{suiv.id}<ArrowRight aria-hidden className="h-4 w-4" /></Link> : <span />}
