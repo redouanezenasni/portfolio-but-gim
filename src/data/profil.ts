@@ -18,7 +18,11 @@ export const profil = {
 }
 
 export const logiciels = [
-  { nom: 'SolidWorks', niveau: 'Niveau débutant' },
+  { nom: 'PL7 Pro' },
+  { nom: 'QElectroTech' },
+  { nom: 'Power BI' },
+  { nom: 'Schémaplic' },
+  { nom: 'WinRelais' },
   { nom: 'Microsoft Word' },
   { nom: 'Microsoft Excel' },
   { nom: 'Microsoft PowerPoint' },
