@@ -1,8 +1,8 @@
 import type { Realisation } from '../../types'
 
-export const etudeAmpere: Realisation = {
-  slug: 'etude-ampere-douai',
-  code: 'Étude documentaire',
+export const sae204: Realisation = {
+  slug: 'sae-2-04',
+  code: 'SAÉ 2.04 – Gestion de la maintenance',
   titre: 'Management et maintenance industrielle chez Ampere Douai',
   semestre: 'S2',
   domaine: 'Management de la maintenance',

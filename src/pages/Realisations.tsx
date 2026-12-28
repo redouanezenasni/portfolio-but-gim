@@ -12,7 +12,7 @@ export default function Realisations() {
   const liste = realisations.filter((r) => filtre === 'tous' || r.semestre === filtre)
   return (
     <>
-      <PageHeader titre="Réalisations" intro="Mes SAÉ et travaux, du semestre 1 au semestre en cours. Chaque carte ouvre une fiche complète avec ses preuves." />
+      <PageHeader titre="Réalisations" intro="Retrouve ici les SAÉ et les différents travaux réalisés pendant mon BUT GIM. Chaque projet dispose d’une fiche qui présente le travail effectué, les compétences mobilisées et les documents associés." />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div role="group" aria-label="Filtrer par semestre" className="flex flex-wrap gap-2">
           {options.map((s) => (

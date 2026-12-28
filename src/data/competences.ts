@@ -58,33 +58,39 @@ export const competences: Competence[] = [
     ],
 
   },
+  
   {
     id: 'C3',
     titre: 'Organiser l’installation d’un système pluritechnique',
     presentation:
-      'Organiser l’installation d’un système, c’est préparer les différents éléments avant de les mettre en service. Il faut comprendre ce que l’installation doit faire, repérer les composants, réaliser les branchements et vérifier que tout fonctionne comme prévu.',
+      'Organiser l’installation d’un système, c’est préparer les différents éléments avant de les mettre en service. Il faut comprendre le fonctionnement attendu, identifier les composants nécessaires, préparer les schémas et prévoir les opérations à réaliser.',
     implique: [
-      'Préparer une installation en identifiant les composants, les entrées et les sorties, et en définissant le fonctionnement attendu à l’aide d’outils comme le GRAFCET (AC13.01).',
+      'Préparer une installation en identifiant les composants, les entrées et les sorties, et en définissant le fonctionnement attendu à l’aide d’outils adaptés (AC13.01).',
       'Réaliser les opérations nécessaires à l’installation : programmation, câblage et vérification du fonctionnement sur un banc d’essai (AC13.02).',
     ],
     appris: [
+      'Analyser le cahier des charges d’une installation et identifier les composants nécessaires à l’automatisation d’une perceuse à colonne (SAÉ 1.03).',
+      'Étudier les circuits électriques de puissance et de commande, ainsi que les dispositifs de protection et de sécurité (SAÉ 1.03).',
+      'Participer à la préparation des schémas électriques et du plan d’implantation de l’armoire (SAÉ 1.03).',
       'Lire un cahier des charges et identifier les entrées et les sorties nécessaires au fonctionnement d’un système automatisé (SAÉ 2.03).',
       'Construire deux GRAFCET pour décrire le fonctionnement normal du système et la gestion des défauts (SAÉ 2.03).',
       'Programmer le fonctionnement de l’installation avec le logiciel PL7 Pro (SAÉ 2.03).',
       'Vérifier le fonctionnement du programme en simulant les niveaux d’eau et différentes situations de défaut à l’aide de voyants (SAÉ 2.03).',
     ],
     difficultes: [
-      'Traduire le cahier des charges en étapes de fonctionnement claires pour construire le GRAFCET.',
-      'Bien comprendre les transitions et les conditions nécessaires au passage d’une étape à une autre.',
-      'Repérer les entrées et les sorties de l’automate pour réaliser correctement le câblage.',
+      'Comprendre le fonctionnement global de la perceuse à colonne et identifier le rôle des différents composants électriques (SAÉ 1.03).',
+      'Comprendre l’organisation des circuits de puissance et de commande et les dispositifs de sécurité (SAÉ 1.03).',
+      'Traduire le cahier des charges en étapes de fonctionnement claires pour construire le GRAFCET (SAÉ 2.03).',
+      'Bien comprendre les transitions et les conditions nécessaires au passage d’une étape à une autre (SAÉ 2.03).',
+      'Repérer les entrées et les sorties de l’automate pour réaliser correctement le câblage (SAÉ 2.03).',
     ],
     progression: [
-      'M’améliorer dans la réalisation et la lecture de schémas électriques.',
-      'Gagner en autonomie lors du câblage et du raccordement des équipements.',
+      'M’améliorer dans la lecture et la réalisation de schémas électriques.',
+      'Gagner en autonomie dans la préparation, le câblage et le raccordement des équipements.',
       'Être davantage capable de diagnostiquer et de corriger les défauts d’une installation automatisée.',
     ],
   },
-  
+
   {
     id: 'C4',
     titre: 'Participer à la gestion des moyens techniques et humains d’un service',
