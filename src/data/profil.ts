@@ -10,7 +10,7 @@ export const profil = {
   anneeUniversitaire: '2026-2027',
   titreSite: 'Portfolio – Génie Industriel & Maintenance',
   sousTitre: 'Parcours Ingénierie des Systèmes Pluritechniques',
-  accroche: "Ici, je présente mon parcours, ce que j'apprends et les projets que j'ai réalisés en BUT GIM.",
+  accroche: "Étudiant en deuxième année de BUT Génie Industriel et Maintenance, je vous présente mon parcours, les compétences développées au fil de ma formation et les projets techniques auxquels j'ai participé.",
   domainesInteret: ['Mécanique', 'Maintenance industrielle', 'Automatisme', 'Conception industrielle'],
   objectif: 'Poursuivre mes études en école d’ingénieurs après le BUT.',
   // Photo de profil ou photo industrielle : dépose le fichier dans public/images/ puis renseigne son chemin.

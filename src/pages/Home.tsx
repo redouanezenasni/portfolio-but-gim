@@ -32,30 +32,48 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-        <h2 className="text-3xl font-semibold">Mon profil</h2>
-        <div className="mt-6 grid gap-6 md:grid-cols-3">
-          <div className="carte p-5">
-            <h3 className="text-xl font-semibold">Ma formation</h3>
-<p className="mt-2 text-nuit-700">
-  Je suis en deuxième année de BUT Génie Industriel et Maintenance à l'IUT de Tremblay-en-France.
-</p>
-          </div>
-          <div className="carte p-5">
-            <h3 className="text-xl font-semibold">Mon parcours</h3>
-<p className="mt-2 text-nuit-700">
-  J'ai choisi le parcours ISP, qui me permet de découvrir différents domaines liés aux systèmes industriels.
-</p>
-          </div>
-          <div className="carte p-5">
-            <h3 className="text-xl font-semibold">Ce qui m'intéresse</h3>
-<p className="mt-2 text-nuit-700">
-  J'aime particulièrement l'automatisme, comprendre le fonctionnement des machines et découvrir les systèmes automatisés.
-</p> 
-          </div>
-        </div>
-        <p className="mt-4"><Link to="/a-propos" className="lien">En savoir plus sur mon parcours</Link></p>
-      </section>
+      
+<section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+  <h2 className="text-3xl font-semibold">Mon profil</h2>
+
+  <div className="mt-6 grid gap-6 md:grid-cols-3">
+    <div className="carte p-5">
+      <h3 className="text-xl font-semibold">Ma formation</h3>
+      <p className="mt-2 text-nuit-700">
+        Je suis actuellement en deuxième année de BUT Génie Industriel et
+        Maintenance à l'IUT de Tremblay-en-France. Cette formation me permet
+        d'aborder plusieurs domaines techniques et de mettre progressivement
+        en pratique les connaissances acquises.
+      </p>
+    </div>
+
+    <div className="carte p-5">
+      <h3 className="text-xl font-semibold">Mon parcours</h3>
+      <p className="mt-2 text-nuit-700">
+        J'ai choisi le parcours Ingénierie des Systèmes Pluritechniques (ISP),
+        qui me permet d'approfondir différents aspects des systèmes industriels,
+        notamment leur fonctionnement, leur automatisation et leur maintenance.
+      </p>
+    </div>
+
+    <div className="carte p-5">
+      <h3 className="text-xl font-semibold">Ce qui m'intéresse</h3>
+      <p className="mt-2 text-nuit-700">
+        Je m'intéresse particulièrement à l'automatisme et à la programmation.
+        J'apprécie également les mathématiques appliquées et l'électricité,
+        ainsi que les travaux pratiques qui permettent de comprendre
+        concrètement le fonctionnement des systèmes.
+      </p>
+    </div>
+  </div>
+
+  <p className="mt-4">
+    <Link to="/a-propos" className="lien">
+      En savoir plus sur mon parcours
+    </Link>
+  </p>
+</section>
+
 
       <section className="bg-gris py-14">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -88,13 +106,6 @@ export default function Home() {
         </div>
         <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {miseEnAvant.map((r) => <RealisationCard key={r.slug} r={r} />)}
-        </div>
-        <div className="carte mt-8 flex flex-wrap items-center justify-between gap-4 border-cyan bg-cyan/10 p-6">
-          <div>
-            <h3 className="text-2xl font-semibold">Projet GIM’ÉOLE</h3>
-            <p className="mt-1 max-w-2xl text-nuit-700">Une éolienne conçue pour des essais en soufflerie : maintenance (SAÉ 2.01) et contrôle et mesure (SAÉ 2.05).</p>
-          </div>
-          <Link to="/projet-gimeole" className="btn-nuit">Découvrir le projet <ArrowRight aria-hidden className="h-4 w-4" /></Link>
         </div>
       </section>
     </>
