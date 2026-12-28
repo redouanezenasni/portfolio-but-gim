@@ -15,7 +15,7 @@ export interface Preuve {
   label: string
   /** chemin relatif à public/, ex. 'documents/sae-1-01.pdf' */
   fichier: string
-  type: 'pdf' | 'image'
+  type: 'pdf' | 'image' | 'video'
   note?: string
 }
 

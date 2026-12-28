@@ -3,6 +3,7 @@ import type { Realisation } from '../../types'
 import { sae101 } from './sae-1-01'
 import { sae102 } from './sae-1-02'
 import { sae103 } from './sae-1-03'
+import { sae104 } from './sae-1-04'
 import { sae105 } from './sae-1-05'
 import { sae201 } from './sae-2-01'
 import { sae202 } from './sae-2-02'
@@ -16,6 +17,7 @@ export const realisations: Realisation[] = [
   sae101,
   sae102,
   sae103,
+  sae104,
   sae105,
   sae201,
   sae202,
