@@ -1,24 +1,27 @@
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
-import Home from './pages/Home'
+import Chambre from './pages/Chambre'
+import Accueil from './pages/Accueil'
+import Documents from './pages/Documents'
+import Explorateur from './pages/Explorateur'
 import About from './pages/About'
 import Competences from './pages/Competences'
 import CompetenceDetail from './pages/CompetenceDetail'
-import Realisations from './pages/Realisations'
-import RealisationDetail from './pages/RealisationDetail'
 import Evolution from './pages/Evolution'
 import NotFound from './pages/NotFound'
 
 export default function App() {
   return (
     <Routes>
+      <Route index element={<Chambre />} />
       <Route element={<Layout />}>
-        <Route index element={<Home />} />
+        <Route path="accueil" element={<Accueil />} />
+        <Route path="documents" element={<Documents />} />
         <Route path="a-propos" element={<About />} />
         <Route path="competences" element={<Competences />} />
         <Route path="competences/:id" element={<CompetenceDetail />} />
-        <Route path="realisations" element={<Realisations />} />
-        <Route path="realisations/:slug" element={<RealisationDetail />} />
+        <Route path="realisations" element={<Explorateur />} />
+        <Route path="realisations/:slug" element={<Explorateur />} />
         <Route path="evolution" element={<Evolution />} />
         <Route path="*" element={<NotFound />} />
       </Route>
