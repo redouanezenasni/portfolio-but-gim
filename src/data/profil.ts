@@ -33,9 +33,10 @@ export const logiciels = [
 export const outilsSAE = [{ nom: 'PL7 Pro', contexte: 'Programmation d’un automate — SAÉ 2.03' }]
 
 export const navigation = [
-  { to: '/', label: 'Accueil' },
+  { to: '/accueil', label: 'Accueil' },
   { to: '/a-propos', label: 'À propos' },
+  { to: '/evolution', label: 'Parcours' },
   { to: '/competences', label: 'Compétences' },
-  { to: '/realisations', label: 'Réalisations' },
-  { to: '/evolution', label: 'Évolution' },
+  { to: '/realisations', label: 'Réalisations (SAÉ)' },
+  { to: '/documents', label: 'Documents' },
 ]

@@ -3,7 +3,7 @@ import DocLink from '../components/DocLink'
 
 export default function Documents() {
   return (
-    <div className="space-y-4 p-4">
+    <div className="page">
       <h1 className="text-3xl">Documents</h1>
       {realisations.filter((r) => r.preuves.length).map((r) => (
         <section key={r.slug} className="fen"><h2>{r.code} — {r.titre}</h2>

@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { navigation, profil } from '../data/profil'
+import { profil } from '../data/profil'
+import { rubriques as navigation } from '../data/nav'
 
-const icones = ['🏠', '👤', '🎓', '⚙️', '🗂️', '📁']
 
 export default function Layout() {
   const { pathname } = useLocation()
@@ -28,7 +28,7 @@ export default function Layout() {
       </header>
       <div className="corps">
         <nav aria-label="Navigation principale">
-          {navigation.map((n, i) => <NavLink key={n.to} to={n.to}><span aria-hidden>{icones[i]}</span>{n.label}</NavLink>)}
+          {navigation.map(({ to, label, Icone }) => <NavLink key={to} to={to} onClick={() => zone.current?.scrollTo(0, 0)}><Icone aria-hidden size={18} />{label}</NavLink>)}
         </nav>
         <main ref={zone}>
           <Outlet />

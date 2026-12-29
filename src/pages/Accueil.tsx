@@ -1,16 +1,7 @@
 import { Link } from 'react-router-dom'
 import { profil } from '../data/profil'
 import Home from './Home'
-
-function Engrenage() {
-  return (
-    <svg viewBox="-110 -110 220 220" className="engrenage" aria-hidden>
-      {Array.from({ length: 18 }, (_, i) => <rect key={i} x="-9" y="-102" width="18" height="22" transform={`rotate(${i * 20})`} />)}
-      {[84, 62, 36, 18].map((r) => <circle key={r} r={r} />)}
-      <path d="M-105 0H105M0-105V105" strokeDasharray="10 4" />
-    </svg>
-  )
-}
+import img from '../assets/chambre.webp'
 
 export default function Accueil() {
   return (
@@ -26,7 +17,7 @@ export default function Accueil() {
             <Link to="/competences">📁 Compétences</Link><br />
             <Link to="/documents">📁 Mes documents</Link></p></div>
         </div>
-        <Engrenage />
+        <figure className="vignette"><div style={{ backgroundImage: `url(${img})` }} role="img" aria-label="Lever du soleil vu depuis la chambre" /></figure>
       </section>
       <Home />
     </>
